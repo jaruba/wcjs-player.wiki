@@ -20,9 +20,9 @@
 
 ``.playing()`` - returns true if the player is playing or false otherwise
 
-``.position()`` - get/set playback time in milliseconds
+``.position(float)`` - get/set playback time in milliseconds
 
-``.time()`` - get/set normalized position in multimedia stream item given as a float value between [0.0 - 1.0]
+``.time(int)`` - get/set normalized position in multimedia stream item given as a float value between [0.0 - 1.0]
 
 ### Video Functions
 
