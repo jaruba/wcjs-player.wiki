@@ -22,6 +22,6 @@ For NW.js, Electron and all Chromium based platforms with Node.js support:
 
 For Web Browsers:
 
-- [WebChimera NPAPI Player](https://github.com/jaruba/WebChimeraPlayer) - full featured video player created in QML with it's own advanced JS API based on ``WebChimera NPAPI Plugin``
+- [WebChimera NPAPI Player](https://github.com/jaruba/WebChimeraPlayer) - full featured video player created in QML with it's own advanced JS API based on WebChimera NPAPI Plugin
 - [WebChimera NPAPI Plugin](https://github.com/RSATom/WebChimera) - Web Browser NPAPI Plugin based on Vlc + Firebreath + Qt Quick 2/Qml
 
