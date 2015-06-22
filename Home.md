@@ -2,7 +2,7 @@
 
 WebChimera is a non-profit organization dedicated to bringing the most powerful video tools in the hands of developers.
 
-With a team of very experienced developers, we have managed to create incredible projects that have helped hundreds of developers to create amazing apps and websites.
+With a team of very experienced developers, we have created incredible projects that have helped hundreds of developers to make amazing apps and websites.
 
 ### How can I help?
 
