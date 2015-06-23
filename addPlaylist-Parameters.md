@@ -5,6 +5,8 @@
         vlcArgs: [...]
     });
 
+- [more code examples](https://github.com/jaruba/wcjs-player/wiki/Code-Examples#creating-a-playlist)
+
 ### Parameters
 
 ``url`` - video path or url
