@@ -1,8 +1,6 @@
 ### Player Functions
 
-``.addPlayer(parameters)`` - adds the player to any element of the page, should only be used once when declaring the player
-
-- ``parameters`` - optional JSON object containing parameters, currently only supports ``multiscreen`` (boolean, defaults to "false", [see multiscreen demo](https://github.com/jaruba/node-vlc-multiscreen/))
+``.addPlayer(parameters)`` - adds the player to any element of the page, should only be used once when declaring the player (``parameters`` are optional, [see list of supported params](https://github.com/jaruba/wcjs-player/wiki/addPlayer-Parameters))
 
 ``.state()`` - get state in human readable format
 
@@ -87,4 +85,3 @@
 ``.onForward(function)`` - triggers when the player's fastforwarding through the media (works only when an input supports forward playback)
 
 ``.onBackward(function)`` - triggers when the player's going backwards through the media (works only when an input supports backwards playback)
-
