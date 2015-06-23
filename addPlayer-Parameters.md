@@ -2,7 +2,8 @@
 
     player.addPlayer({ multiscreen: 1, vlcArgs: ["--network-cache:30000:] });
 
-[see demo of single player](https://github.com/jaruba/node-vlcPlayer-demo)
+- [more code examples](https://github.com/jaruba/wcjs-player/wiki/Code-Examples#initialization)
+- [demo app of single player](https://github.com/jaruba/node-vlcPlayer-demo)
 
 ### Parameters
 
