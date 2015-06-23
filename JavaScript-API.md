@@ -1,6 +1,6 @@
 ### Player Functions
 
-``.addPlayer(parameters)`` - adds the player to any element of the page, should only be used once when declaring the player (``parameters`` are optional, [see list of supported params](https://github.com/jaruba/wcjs-player/wiki/addPlayer-Parameters))
+``.addPlayer(parameters)`` - adds the player to any element of the page, should only be used once when declaring the player (``parameters`` is optional, [see list of supported params](https://github.com/jaruba/wcjs-player/wiki/addPlayer-Parameters))
 
 ``.state()`` - get state in human readable format
 
