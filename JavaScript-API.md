@@ -1,6 +1,6 @@
 ### Player Functions
 
-``.addPlayer(parameters)`` - adds the player to any element of the page, should only be used once when declaring the player (``parameters`` is optional, [see list of supported params](https://github.com/jaruba/wcjs-player/wiki/addPlayer-Parameters))
+``.addPlayer(parameters)`` - adds the player to any element of the page, should only be used once when declaring the player (``parameters`` is optional, see [supported parameters](https://github.com/jaruba/wcjs-player/wiki/addPlayer-Parameters) and [demo usage](https://github.com/jaruba/wcjs-player/wiki/Code-Examples#initialization))
 
 ``.state()`` - get state in human readable format
 
@@ -32,7 +32,7 @@
 
 ### Playlist Functions
 
-``.addPlaylist(playlist)`` - Adds videos to the playlist (accepts strings, arrays and objects)
+``.addPlaylist(playlist)`` - Adds videos to the playlist (accepts strings, arrays and objects, see [supported parameters](https://github.com/jaruba/wcjs-player/wiki/addPlaylist-Parameters) and [demo usage](https://github.com/jaruba/wcjs-player/wiki/Code-Examples#creating-a-playlist))
 
 ``.next()`` - iterate to the next playlist item
 
