@@ -7,6 +7,16 @@
 
 ### Parameters
 
-``vlcArgs`` - array, passes arguments to VLC [see list](https://wiki.videolan.org/VLC_command-line_help)
+``autoplay`` - boolean, video will start playback automatically. default is ``false``
 
-``multiscreen`` - boolean, defaults to "false", [see multiscreen demo](https://github.com/jaruba/node-vlc-multiscreen/)
+``mute`` - boolean, playback will start muted. default is ``false``
+
+``loop`` - boolean, replay the video(s) on end. default is ``false``
+
+``allowFullscreen`` - boolean, if fullscreen is allowed. default is ``true``
+
+``multiscreen`` - boolean, defaults to ``false``, [see multiscreen demo](https://github.com/jaruba/node-vlc-multiscreen/)
+
+``buffer`` - int, specifies the caching value (in milliseconds) for network resources. (also known as buffering cache)
+
+``vlcArgs`` - array, passes arguments to VLC [see list](https://wiki.videolan.org/VLC_command-line_help)
