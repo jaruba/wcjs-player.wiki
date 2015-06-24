@@ -9,6 +9,8 @@
 
 ### Parameters
 
-``url`` - video path or url
+``url`` - string, video path or url
+
+``title`` - string, set a custom title for the playlist item
 
 ``vlcArgs`` - array, passes arguments to VLC [see list](https://wiki.videolan.org/VLC_command-line_help)
