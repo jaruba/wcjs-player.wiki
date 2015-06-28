@@ -58,6 +58,15 @@
 
 ``.mute(bool)`` - get/set mute (boolean, if no value set it will return the current mute state)
 
+### Subtitle Functions
+External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-player/wiki/addPlaylist-Parameters)
+
+``.subTrack(int)`` - get/set the currently playing subtitle (internal video subtitles and external subtitles)
+
+``.subDesc(int)`` - returns an object with information about the subtitle track (object includes: language, type, url, extension)
+
+``.subCount()`` - returns the total number of subtitles (interval video subtitles and external subtitles)
+
 ### Events
 
 ``.onMediaChanged(function)`` - triggers when the playlist item has changed
