@@ -15,7 +15,7 @@
 
 ``vlcArgs`` - array, passes arguments to VLC [see list](https://wiki.videolan.org/VLC_command-line_help)
 
-``subtitles`` - object containing language and external subtitle link.
+``subtitles`` - object containing language and external subtitle link (supported formats: SRT, SUB, WebVTT)
 
 Example for ``subtitles`` parameter
 
