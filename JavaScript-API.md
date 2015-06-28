@@ -63,7 +63,7 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.subTrack(int)`` - get/set the currently playing subtitle (internal video subtitles and external subtitles)
 
-``.subDesc(int)`` - returns an object with information about the subtitle track (object includes: language, type, url, extension)
+``.subDesc(int)`` - returns an object with information about the subtitle track (includes: language, type, url, ext)
 
 ``.subCount()`` - returns the total number of subtitles (interval video subtitles and external subtitles)
 
