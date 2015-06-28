@@ -14,3 +14,15 @@
 ``title`` - string, set a custom title for the playlist item
 
 ``vlcArgs`` - array, passes arguments to VLC [see list](https://wiki.videolan.org/VLC_command-line_help)
+
+``subtitles`` - object containing language and external subtitle link.
+
+Example for ``subtitles`` parameter
+
+    player.addPlaylist({
+        url: "http://archive.org/download/CartoonClassics/Krazy_Kat_-_Keeping_Up_With_Krazy.mp4",
+        subtitles: {
+            "Hungarian": "http://my.subtitle.server/hungarian.srt",
+            "Polish": "http://my.subtitle.server/polish.sub"
+        }
+    });
