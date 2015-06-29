@@ -20,7 +20,7 @@
 
 ``.position(float)`` - get/set playback time in milliseconds
 
-``.time(int)`` - get/set normalized position in multimedia stream item given as a float value between [0.0 - 1.0]
+``.time(i)`` - get/set normalized position in multimedia stream item given as a float value between [0.0 - 1.0]
 
 ### Video Functions
 
@@ -40,6 +40,8 @@
 
 ``.itemCount()`` - returns the number of playlist items
 
+``.itemDesc(i)`` - returns the [media object](https://github.com/RSATom/WebChimera.js/wiki/JavaScript-API#vlcmedia)
+
 ``.currentItem(i)`` - get/set the current playlist item
 
 ``.playItem(i)`` - set the current playing playlist item
@@ -52,20 +54,30 @@
 
 ### Audio Functions
 
-``.volume(int)`` - get/set volume (can be an integer between 0 and 200, if no value set it will return the current volume)
+``.volume(i)`` - get/set volume (can be an integer between 0 and 200, if no value set it will return the current volume)
 
 ``.toggleMute()`` - toggle mute
 
 ``.mute(bool)`` - get/set mute (boolean, if no value set it will return the current mute state)
 
+``.audioCount()`` - returns the number of audio tracks available
+
+``.audioTrack(i)`` - gets/sets currently playing audio track by index number, a value of 0 means the audio is/will be disabled
+
+``.audioDesc(i)`` - returns the i-th audio track name. 0 corresponds to disable and 1 to the first audio track
+
+``.audioDelay(i)`` - change audio track delay (in milliseconds, can be positive or negative number)
+
 ### Subtitle Functions
 External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-player/wiki/addPlaylist-Parameters)
 
-``.subTrack(int)`` - get/set the currently playing subtitle (internal video subtitles and external subtitles)
+``.subTrack(i)`` - get/set the currently playing subtitle (internal video subtitles and external subtitles)
 
-``.subDesc(int)`` - returns an object with information about the subtitle track (includes: language, type, url, ext)
+``.subDesc(i)`` - returns an object with information about the subtitle track (includes: language, type, url, ext)
 
 ``.subCount()`` - returns the total number of subtitles (interval video subtitles and external subtitles)
+
+``.subDelay(i)`` - change subtitle track delay (in milliseconds, can be positive or negative number)
 
 ### Events
 
