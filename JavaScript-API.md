@@ -4,7 +4,7 @@
 
 ``.state()`` - get state in human readable format
 
-``.stateInt()`` - get state in int format - *[see int values for states](https://wiki.videolan.org/Documentation:WebPlugin/#Input_object)*
+``.stateInt()`` - get state in int format - *Idle = 0, Opening = 1, Buffering = 2, Playing = 3, Paused = 4, Stopping = 5, Ended = 6, Error = 7*
 
 ### Playback Functions
 
@@ -81,9 +81,9 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.subDesc(i)`` - returns an object with information about the subtitle track (includes: language, type, url, ext)
 
-``.subCount()`` - returns the total number of subtitles (interval video subtitles and external subtitles)
-
 ``.subDelay(i)`` - change subtitle track delay (in milliseconds, can be positive or negative number)
+
+``.subCount()`` - returns the total number of subtitles (interval video subtitles and external subtitles)
 
 ### Events
 
