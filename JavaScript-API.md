@@ -30,6 +30,8 @@
 
 ``.length()`` - get video's total length in milliseconds
 
+``.deinterlace(string)`` - string, set deinterlace mode (can be 'disabled', 'blend', 'bob', 'discard', 'linear', 'mean', 'x', 'yadif' or 'yadif2x')
+
 ### Playlist Functions
 
 ``.addPlaylist(playlist)`` - Adds videos to the playlist (accepts strings, arrays and objects, see [supported parameters](https://github.com/jaruba/wcjs-player/wiki/addPlaylist-Parameters) and [demo usage](https://github.com/jaruba/wcjs-player/wiki/Code-Examples#creating-a-playlist))
