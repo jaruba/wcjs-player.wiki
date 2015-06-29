@@ -105,9 +105,9 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.onError(function)`` - triggers when the player has encountered an error and is unable to continue
 
-``.onState(function)`` - triggers when the event has changed (returns a string, can be "idle", "opening", "playing", "paused", "stopping", "ended" or "error")
+``.onState(function)`` - triggers when the event has changed (returns a string, can be "idle", "opening", "buffering", "playing", "paused", "stopping", "ended" or "error")
 
-``.onStateInt(function)`` - triggers when the event has changed (returns a int, values can be 0 - 6)
+``.onStateInt(function)`` - triggers when the event has changed (returns a int, values can be 0 - 7)
 
 ``.onTime(function)`` - triggers when the player's time changed
 
