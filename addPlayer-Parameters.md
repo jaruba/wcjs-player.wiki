@@ -19,4 +19,6 @@
 
 ``buffer`` - int, specifies the caching value (in milliseconds) for network resources. (also known as buffering cache)
 
+``titleBar`` - string, specifies when and if the Title Bar should be visible. (default value is "fullscreen", possible values can be "fullscreen", "minimized", "both" or "none")
+
 ``vlcArgs`` - array, passes arguments to VLC [see list](https://wiki.videolan.org/VLC_command-line_help)
