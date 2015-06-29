@@ -70,6 +70,8 @@
 
 ``.audioChan(string)`` - string, get/set audio channel (can be "error", "stereo", "reverseStereo", "left", "right" or "dolby")
 
+``.audioChanInt(i)`` - int, get/set audio channel in int format - *Error = -1, Stereo = 1, Reverse Stereo = 2, Left = 3, Right = 4, Dolby = 5*
+
 ### Subtitle Functions
 External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-player/wiki/addPlaylist-Parameters)
 
