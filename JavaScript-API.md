@@ -4,7 +4,7 @@
 
 ``.state()`` - get state in human readable format
 
-``.stateInt()`` - get state in int format
+``.stateInt()`` - get state in int format - *[see int values for states](https://wiki.videolan.org/Documentation:WebPlugin/#Input_object)*
 
 ### Playback Functions
 
@@ -67,6 +67,8 @@
 ``.audioDesc(i)`` - returns the i-th audio track name. 0 corresponds to disable and 1 to the first audio track
 
 ``.audioDelay(i)`` - change audio track delay (in milliseconds, can be positive or negative number)
+
+``.audioChan(string)`` - string, get/set audio channel (can be "error", "stereo", "reverseStereo", "left", "right" or "dolby")
 
 ### Subtitle Functions
 External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-player/wiki/addPlaylist-Parameters)
