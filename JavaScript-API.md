@@ -2,7 +2,7 @@
 
 ``.addPlayer(parameters)`` - adds the player to any element of the page, should only be used once when declaring the player (``parameters`` is optional, see [supported parameters](https://github.com/jaruba/wcjs-player/wiki/addPlayer-Parameters) and [demo usage](https://github.com/jaruba/wcjs-player/wiki/Code-Examples#initialization))
 
-``.state()`` - get state in human readable format
+``.state()`` - get state in human readable format (can be "idle", "opening", "buffering", "playing", "paused", "stopping", "ended" or "error")
 
 ``.stateInt()`` - get state in int format - *Idle = 0, Opening = 1, Buffering = 2, Playing = 3, Paused = 4, Stopping = 5, Ended = 6, Error = 7*
 
