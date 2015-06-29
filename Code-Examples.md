@@ -72,6 +72,7 @@ This method is useful if you also want to declare specific parameters for each p
 
 ### Event Listeners
 
+    player.onState(function(state) { console.log("current state: "+state); });
     player.onBuffering(function(percent) { console.log("buffering "+percent+"%"); });
     player.onPosition(function(pos) { console.log("current position: "+pos); }); // from 0.0 to 1.0
     player.onTime(function(t) { console.log("current time: "+t); }); // in milliseconds
