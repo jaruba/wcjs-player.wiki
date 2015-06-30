@@ -22,6 +22,8 @@
 
 ``.time(i)`` - get/set normalized position in multimedia stream item given as a float value between [0.0 - 1.0]
 
+``.rate(i)`` - get/set input speed given as float (1.0 for normal speed, 0.5 for half speed, 2.0 for twice as fast, etc.)
+
 ### Video Functions
 
 ``.width()`` - get video's original width
@@ -30,7 +32,15 @@
 
 ``.length()`` - get video's total length in milliseconds
 
+``.aspectRatio(string)`` - string, get/set aspect ratio (common values are "Default", "1:1", "4:3", "16:9", "16:10", "2.21:1", "2.35:1", "2.39:1", "5:4")
+
+``.crop(string)`` - string, get/set crop (common values are "Default", "16:10", "16:9", "1.85:1", "2.21:1", "2.35:1", "2.39:1", "5:3", "4:3", "5:4", "1:1")
+
+``.zoom(i)`` - int/float, get/set zoom, can be any positive number or float including 0 (zero hides the video feed completely)
+
 ``.deinterlace(string)`` - string, set deinterlace mode (can be 'disabled', 'blend', 'bob', 'discard', 'linear', 'mean', 'x', 'yadif' or 'yadif2x')
+
+``.fps()`` - get video's frames per second returned as a float (typically 60.0, 50.0, 23.976, etc.)
 
 ### Playlist Functions
 
