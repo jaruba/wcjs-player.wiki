@@ -107,6 +107,10 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.ui(bool)`` - boolean, sets User Interface visibility
 
+``.hideVideo()`` - hides the video feed
+
+``.showVideo()`` - shows the video feed
+
 ### Events
 
 ``.onMediaChanged(function)`` - triggers when the playlist item has changed
