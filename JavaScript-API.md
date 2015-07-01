@@ -95,7 +95,7 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.subCount()`` - returns the total number of subtitles (interval video subtitles and external subtitles)
 
-### Subtitle Functions
+### UI Functions
 
 ``.toggleFullscreen()`` - toggles fullscreen mode
 
