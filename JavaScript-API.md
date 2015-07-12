@@ -99,7 +99,7 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.toggleFullscreen()`` - toggles fullscreen mode
 
-``.fullscreen(bool)`` - boolean, true - maximize, false - minimize
+``.fullscreen(bool)`` - boolean, true - maximize, false - minimize, if no value set, it will return the screen state
 
 ``.playlist(bool)`` - optional boolean, sets playlist menu visibility, if no value set, it will return the playlist menu HTML element
 
