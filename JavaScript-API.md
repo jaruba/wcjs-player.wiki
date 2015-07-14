@@ -111,6 +111,8 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.notify(string)`` - string, echoes a message to the video surface. (the text slowly fades out after 1 second)
 
+``.animatePause()`` - call after using ``.play()``, ``.pause()`` or ``.togglePause()`` to start the Pause / Play animation.
+
 ### Events
 
 ``.onMediaChanged(function)`` - triggers when the playlist item has changed
