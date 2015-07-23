@@ -144,3 +144,5 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 ``.onForward(function)`` - triggers when the player's fastforwarding through the media (works only when an input supports forward playback)
 
 ``.onBackward(function)`` - triggers when the player's going backwards through the media (works only when an input supports backwards playback)
+
+``.onFrameSetup(function)`` - triggers when the video's first frame is received, can be used to get the width and height of the video if you need it as soon as it becomes available (returns width, height, pixelFormat and videoFrame, the last two are only required by the ``wcjs-renderer`` module)
