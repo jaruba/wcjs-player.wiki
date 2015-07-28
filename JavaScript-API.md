@@ -137,9 +137,9 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.onStateInt(function)`` - triggers when the event has changed (returns a int, values can be 0 - 7)
 
-``.onTime(function)`` - triggers when the player's time changed
+``.onTime(function)`` - triggers when the player's time changed (returns a int, the current playback position in milliseconds)
 
-``.onPosition(function)`` - triggers when the player's position changed
+``.onPosition(function)`` - triggers when the player's position changed (returns a float, the current playback position from 0.0 to 1.0)
 
 ``.onForward(function)`` - triggers when the player's fastforwarding through the media (works only when an input supports forward playback)
 
