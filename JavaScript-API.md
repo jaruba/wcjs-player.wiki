@@ -18,9 +18,9 @@
 
 ``.playing()`` - returns true if the player is playing or false otherwise
 
-``.position(float)`` - get/set playback time in milliseconds
+``.position(float)`` - get/set normalized position in multimedia stream item given as a float value between [0.0 - 1.0]
 
-``.time(i)`` - get/set normalized position in multimedia stream item given as a float value between [0.0 - 1.0]
+``.time(i)`` - get/set playback time in milliseconds
 
 ``.rate(i)`` - get/set input speed given as float (1.0 for normal speed, 0.5 for half speed, 2.0 for twice as fast, etc.)
 
