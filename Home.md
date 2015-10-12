@@ -23,13 +23,15 @@ If you are a user then please **[DONATE](http://www.webchimera.org/donate.php)**
 - [WebChimera.js Renderer](https://www.npmjs.com/package/wcjs-renderer) - uses ``WebChimera.js`` to render a video (by drawing the frames in webgl)
 - [WebChimera.js](https://www.npmjs.com/package/webchimera.js) - libvlc binding, the JS api allows you to control libvlc and get raw frames in UInt8Array
 
-WebChimera.js prebuilts can be downloaded from: https://github.com/RSATom/WebChimera.js/releases
-
-For automating the build process:
+**Automating the building process:**
 - [WebChimera.js Prebuilt](https://www.npmjs.com/package/wcjs-prebuilt)
 - [WebChimera.js Grunt Task](https://www.npmjs.com/package/grunt-wcjs)
 
+Prebuilts can be downloaded from: https://github.com/RSATom/WebChimera.js/releases
+
 **For Web Browsers:**
+
+As these are based on an NPAPI / ActiveX Plugin, it will only work on Firefox and Internet Explorer. Chrome, Opera and Microsoft Edge no longer support it due to NPAPI Deprecation.
 
 - [WebChimera NPAPI Player](https://github.com/jaruba/WebChimeraPlayer) - full featured video player created in QML with it's own advanced JS API based on ``WebChimera NPAPI Plugin``
 - [WebChimera NPAPI Plugin](https://github.com/RSATom/WebChimera) - Web Browser NPAPI Plugin based on Vlc + Firebreath + Qt Quick 2/Qml
