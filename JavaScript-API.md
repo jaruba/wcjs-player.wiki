@@ -8,7 +8,7 @@
 
 ### Playback Functions
 
-``.play()`` - start playing the current playlist item
+``.play(mrl)`` - start playing the current playlist item, if `mrl` is passed, it will play it without adding it to the playlist, but will only work if the player is stopped when using it
 
 ``.pause()`` - pause player
 
