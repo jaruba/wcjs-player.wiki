@@ -141,6 +141,8 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.onPosition(function)`` - triggers when the player's position changed (returns a float, the current playback position from 0.0 to 1.0)
 
+``.onVolume(function)`` - triggers when the volume changes, this is needed to know the last volume as restarting NW.js or Electron will reset the volume to 50%, you should always reset the volume to the last recorded one in the very first playing event (`.onPlaying()`) as VLC does not allow changing volume or pausing until the very first play
+
 ``.onForward(function)`` - triggers when the player's fastforwarding through the media (works only when an input supports forward playback)
 
 ``.onBackward(function)`` - triggers when the player's going backwards through the media (works only when an input supports backwards playback)
