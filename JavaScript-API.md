@@ -123,7 +123,9 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-pl
 
 ``.onBuffering(function)`` - triggers when the player is in buffering state
 
-``.onPlaying(function)`` - triggers when the player enters playing state
+``.onPlaying(function)`` - triggers when the player enters playing state (at the start of playback and when switching from pause to play)
+
+``.onFirstPlay(function)`` - triggers when the player starts playing a new media file
 
 ``.onPaused(function)`` - triggers when the player enters paused state
 
