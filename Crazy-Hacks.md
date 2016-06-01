@@ -94,3 +94,12 @@ player.find('#my-button').on('click', function() {
 });
 ```
 You can also style the button as you want with `#my-button`, even remove `'button'+` (the text of the button) and add a font icon with CSS's `:before`
+
+
+***
+
+### FAQ
+
+!! **Why is `player.find()` being used everywhere?** Because you can add more then 1 player to your page, using this method localizes your changes to one particular player.
+
+!! **This looks like jQuery.** Yes, it is. `wcjs-player` includes jQuery and proxies some of it's methods for easy access to and editing of elements.
