@@ -7,6 +7,8 @@
 
 ### Parameters
 
+``wcjs`` - **mandatory** pass an external `wcjs` object (this is optional, if not set, it will create a `wcjs` object)
+
 ``autoplay`` - boolean, video will start playback automatically. default is ``false``
 
 ``mute`` - boolean, playback will start muted. default is ``false``
@@ -22,7 +24,5 @@
 ``titleBar`` - string, specifies when and if the Title Bar should be visible. (default value is "fullscreen", possible values can be "fullscreen", "minimized", "both" or "none")
 
 ``vlcArgs`` - array, passes arguments to VLC [see list](https://wiki.videolan.org/VLC_command-line_help)
-
-``wcjs`` - pass an external `wcjs` object (this is optional, if not set, it will create a `wcjs` object)
 
 ``wcjsRendererOptions`` - object of parameters for [wcjs-renderer](https://github.com/Magics-Group/wcjs-renderer)
