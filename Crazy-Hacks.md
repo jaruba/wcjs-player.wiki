@@ -95,6 +95,18 @@ player.find('#my-button').on('click', function() {
 ```
 You can also style the button as you want with `#my-button`, even remove `'button'+` (the text of the button) and add a font icon with CSS's `:before`
 
+***
+
+### Get Rendering FPS
+
+Not to be confused with the video's actual FPS (which can be gotten with `player.vlc.input.fps`), this might be lower at times then the actual video FPS due to app performance issues. It can be useful if you want to find the FPS of a live stream (where `player.vlc.input.fps` returns `0` because live streams can serve different videos one after the other with a different FPS).
+
+```
+player.renderer.getFps(function(fps) {
+    console.log('renderer fps is: ' + fps);
+});
+```
+A more detailed description of this method can be [found here](https://github.com/Magics-Group/wcjs-renderer/pull/17#issuecomment-222854307).
 
 ***
 
