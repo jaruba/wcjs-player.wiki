@@ -1,0 +1,80 @@
+WebChimera.js Player is made to be extremely hackable in order to support even the craziest of needs without necessarily being added to the JS API.
+
+This is a list of all the crazy hacks and suggestions that otherwise don't fit in other doc pages.
+
+***
+
+#### Disabling Click to Pause
+
+```
+player.wrapper.find('.wcp-surface').off('click')
+```
+
+***
+
+#### Playing a local file
+
+Requires prepending `file:///` to the absolute path of the media file
+
+```
+player.addPlaylist("file:///E:\\video.mkv");
+// or:
+// player.addPlaylist("file:///E:/video.mkv");
+// for osx / linux
+// player.addPlaylist("file:///home/video.mkv");
+```
+
+***
+
+#### Play Video without adding it to Playlist
+
+```
+player.vlc.play("http://archive.org/download/CartoonClassics/Krazy_Kat_-_Keeping_Up_With_Krazy.mp4");
+```
+
+***
+
+#### Remove "Buffering x%" Text
+
+CSS:
+
+```
+.wcp-status { display: none !important }
+```
+
+***
+
+#### Minimizing Delay Between Audio Track Changes
+
+For streams, when changing the audio track the new selection needs to buffer. You can control this delay by setting a different value for buffer in `.addPlayer`. `buffer` can be set to anything between `0` and `60000` (milliseconds)
+
+_If you set buffer too low, you will experience frame rips (green or gray frames)_
+
+```
+player.addPlayer({
+    buffer: 1000,
+});
+```
+
+***
+
+#### Remove Both Click and Double Click on Video
+
+```
+player.find(".wcp-surface").unbind("click").unbind("dblclick").css("cursor","default","important");
+```
+
+***
+
+### Select Subtitle on Video Load
+
+```
+var params = {url: "the-url", subtitles: {"English": "subs-url"}},
+    player = new wjs("#player").addPlayer({ autoplay: true });
+
+player.onFirstPlay(function() {
+    player.subTrack(1);
+});
+
+player.addPlaylist(params);
+```
