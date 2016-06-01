@@ -100,6 +100,6 @@ You can also style the button as you want with `#my-button`, even remove `'butto
 
 ### FAQ
 
-!! **Why is `player.find()` being used everywhere?** Because you can add more then 1 player to your page, using this method localizes your changes to one particular player.
+!! **Why is `player.find()` being used everywhere?** Because you can add more then 1 player to your page, using this method localizes your changes to one particular player on the page.
 
 !! **This looks like jQuery.** Yes, it is. `wcjs-player` includes jQuery and proxies some of it's methods for easy access to and editing of elements.
