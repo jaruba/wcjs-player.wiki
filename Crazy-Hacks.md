@@ -7,7 +7,7 @@ This is a list of all the crazy hacks and suggestions that otherwise don't fit i
 #### Disabling Click to Pause
 
 ```
-player.wrapper.find('.wcp-surface').off('click')
+player.find('.wcp-surface').off('click')
 ```
 
 ***
@@ -78,3 +78,19 @@ player.onFirstPlay(function() {
 
 player.addPlaylist(params);
 ```
+
+***
+
+### Adding a Custom Button to the Toolbar
+
+```
+var button = '<div id="my-button" class="wcp-button wcp-right">'+
+             'button'+
+             '</div>';
+
+player.find('.wcp-toolbar').append(button);
+player.find('#my-button').on('click', function() {
+    console.log('custom button clicked');
+});
+```
+You can also style the button as you want with `#my-button`, even remove `'button'+` (the text of the button) and add a font icon with CSS's `:before`
